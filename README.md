@@ -2,7 +2,7 @@
 
 MVP de software para que una asociación cacaotera del Huila registre la recepción de lotes, sus transformaciones y su comercialización con trazabilidad, control de inventario, alertas, balance económico, auditoría, respaldo verificable y una ficha pública con código QR.
 
-> Proyecto del equipo KGB en el II Hackathon de Programación, II Feria Universitaria de Ciencia, Tecnología e Innovación del Huila (Universidad Surcolombiana, 15 y 16 de octubre de 2026). El caso, la asociación y los datos son simulados (sintéticos).
+> Proyecto del equipo KGB en el II Hackathon de Programación, II Feria Universitaria de Ciencia, Tecnología e Innovación del Huila (Universidad Surcolombiana, 15 y 16 de octubre de 2026), donde obtuvo el **segundo lugar**. El caso, la asociación y los datos son simulados (sintéticos).
 
 El índice de la entrega y la matriz de trazabilidad están en [`ENTREGA.md`](ENTREGA.md). Las reglas de negocio, la API y los permisos están en [`docs/CONTRATO_TECNICO.md`](docs/CONTRATO_TECNICO.md).
 

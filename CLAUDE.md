@@ -10,12 +10,15 @@ MVP del **II Hackathon de Programación** (USCO, Semillero DEVURITY, 15 y 16 de 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-52%20en%20verde-2EA44F)
 ![Entrega](https://img.shields.io/badge/entrega-v1.0--entrega-3A1F0D)
+![Resultado](https://img.shields.io/badge/resultado-segundo%20lugar-C0C0C0)
 
 ![Página de inicio pública con el video de fondo y la consulta de lotes](docs/capturas/inicio.png)
 
 > **Para los agentes.** Este archivo es el contexto del proyecto y se **versiona** como registro de uso de herramientas, como exige el reto. Claude Code lo lee como `CLAUDE.md`; agy (Antigravity CLI) lo lee a través de `GEMINI.md`, que solo contiene `@./CLAUDE.md`. La fuente de verdad técnica es [`docs/CONTRATO_TECNICO.md`](docs/CONTRATO_TECNICO.md), que se importa abajo: si este archivo y el contrato se contradicen, manda el contrato. Las reglas para trabajar en el repositorio están en la [sección 16](#16-cómo-trabajar-en-este-repositorio). Este archivo se cambia solo por PR a `main`.
 
 @./docs/CONTRATO_TECNICO.md
+
+**Resultado:** el equipo KGB obtuvo el **segundo lugar** del II Hackathon de Programación.
 
 **Entrega final:** etiqueta `v1.0-entrega` sobre el commit de cierre (el hash completo está en la descripción de la etiqueta y se obtiene con `git rev-list -n 1 v1.0-entrega`) · Índice: [`ENTREGA.md`](ENTREGA.md) · Documentación: [`documentos/E01-E09_documentacion_KGB.pdf`](documentos/E01-E09_documentacion_KGB.pdf) · Pitch: [`pitch/`](pitch/) · Tablero: <https://github.com/users/JuanFierro15/projects/1>
 
@@ -578,6 +581,8 @@ Una rama por rol; todo entra a `main` por PR con merge commit (sin squash); un c
 
 **La etiqueta se movió** a pedido del equipo: se creó a las 12:20 sobre `25e8606` y se trasladó al commit de cierre para que la entrega incluya la instalación limpia, la mejora de usabilidad, las herramientas declaradas y este archivo. El hash que se registra es el de la etiqueta actual.
 
+**Resultado del evento:** el proyecto fue calificado y el equipo KGB quedó en el **segundo lugar** del II Hackathon de Programación. Con la calificación se cerraron las tareas que seguían abiertas en el tablero (#25 y #28).
+
 **Hora 12:** a las 02:00 la organización pidió un entregable de documentación para Classroom, sin cambios en el software. Se subió la carpeta `Evidencia2am` (fuera del repositorio). RF09 no cambió; el bloqueo en cascada y el recall se construyeron igual y su regresión está automatizada.
 
 **Defectos encontrados y corregidos:** `GET /api/lotes` sin filtros (CP1, `18b6a4d`); falsas advertencias de integridad entre PowerShell y bash por el BOM (`a11efcb`); la línea horizontal de la traza invisible con movimiento reducido y el sello que dejaba 6 px de scroll a 360 px (corregidos en la revisión de F8B y F8C); placeholders de 3,14:1 (`3891452`); la navegación que ocupaba más de media pantalla en el celular (`d2ca434`).
@@ -747,5 +752,4 @@ La declaración formal está en el apartado E08 de `documentos/E01-E09_documenta
 ## 19. Pendientes tras la entrega
 
 - Revisar con teclado y contraste la barra lateral, el modal de la ficha y `/admin/usuarios` (no se midieron después de `design-test`).
-- Casos manuales (#25) y ensayos del pitch (#28) de Juan Manuel, si quedan abiertos en el tablero.
-- **Antes de la evaluación:** restaurar `respaldo_demo.dump`, cambiar la clave de la base y el `JWT_SECRET` del `.env` del PC de la demostración, y ensayar el pitch (#28) con la demo sobre el Productor C (250 kg), nunca sobre CAC001.
+- Para volver a mostrar la demo: restaurar `respaldo_demo.dump`, cambiar la clave de la base y el `JWT_SECRET` del `.env` si el PC se va a exponer en una red, y hacerla sobre el Productor C (250 kg), nunca sobre CAC001.
