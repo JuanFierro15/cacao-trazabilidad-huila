@@ -752,4 +752,4 @@ La declaración formal está en el apartado E08 de `documentos/E01-E09_documenta
 ## 19. Pendientes tras la entrega
 
 - Revisar con teclado y contraste la barra lateral, el modal de la ficha y `/admin/usuarios` (no se midieron después de `design-test`).
-- Para volver a mostrar la demo: restaurar `respaldo_demo.dump` y hacerla sobre el Productor C (250 kg), nunca sobre CAC001.
+- Para volver a mostrar la demo: restaurar `respaldo_demo.dump`, cambiar la clave de la base y el `JWT_SECRET` del `.env` si el PC se va a exponer en una red, y hacerla sobre el Productor C (250 kg), nunca sobre CAC001.
